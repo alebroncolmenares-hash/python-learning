@@ -1,0 +1,11 @@
+cookie1, cookie2, cookie3 = "Thin Mints", "Samoas", "Tagalongs"
+
+print(cookie1)
+print(cookie2)
+print(cookie3)
+
+x, y, z = 20, 40, 60
+
+print(x)
+print(y)
+print(z)
