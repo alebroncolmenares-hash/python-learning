@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+college = input("Enter your college: ")
+major = input("Enter your major: ")
+favorite_film = input("Enter your favorite film: ")
+
+print("Hello, " + name)
+print("You are " + age + " years old.")
+print("You are attending " + college)
+print("You are studying " + major)
+print("Your favorite film is " + favorite_film)
