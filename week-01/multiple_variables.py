@@ -1,3 +1,8 @@
+# Program: Multiple variables
+# Week 1: Python fundamentals
+# Purpose: Assign several variables in a single line
+# Concepts: multiple assignment, strings, integers, print()
+
 cookie1, cookie2, cookie3 = "Thin Mints", "Samoas", "Tagalongs"
 
 print(cookie1)
