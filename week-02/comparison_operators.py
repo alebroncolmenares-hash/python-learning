@@ -20,9 +20,9 @@ sales_goal = 64
 print(f"Boxes sold: {boxes_sold}")
 print(f"Sales goal: {sales_goal}")
 
-# Goal reached: False
-# Goal exceeded: False
-# Below goal: True
+# Goal reached: True
+# Goal exceeded: True
+# Below goal: False
 # Exactly met goal: False
 
 # Requirements
