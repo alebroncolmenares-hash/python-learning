@@ -26,11 +26,11 @@ print(f"Sales goal: {sales_goal}")
 # Exactly met goal: False
 
 # Requirements
-# - Use f-strings.
-# - Use comparison operators.
-# - Do not use if, elif or else.
-# - Include documentation comments.
-# - Test all three scenarios.
+# Use f-strings.
+# Use comparison operators.
+# Do not use if, elif or else.
+# Include documentation comments.
+# Test all three scenarios.
 
 print(f"Goal reached: {boxes_sold >= sales_goal}")
 print(f"Goal exceeded: {boxes_sold > sales_goal}")
