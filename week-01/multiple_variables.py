@@ -1,5 +1,4 @@
 # Program: Multiple variables
-# Week 1: Python fundamentals
 # Purpose: Assign several variables in a single line
 # Concepts: multiple assignment, strings, integers, print()
 

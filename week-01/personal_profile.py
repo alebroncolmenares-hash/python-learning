@@ -1,5 +1,4 @@
 # Program: Personal profile
-# Week 1: Python fundamentals
 # Purpose: Collect several pieces of information and print a profile summary
 # Concepts: input(), strings, concatenation (+)
 # Note: input() always returns a string, so age stays text here
