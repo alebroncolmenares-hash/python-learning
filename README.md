@@ -1,2 +1,2 @@
 # python-learning
-My 20-week Python learning journey, including coding exercises, mini-projects, database integration, and secure programming practices.
+My 22.5-week Python learning journey, featuring hands-on coding exercises, mini-projects, database integration, cybersecurity, data engineering, MCP development, and secure programming practices.
